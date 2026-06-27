@@ -89,7 +89,8 @@ Businesses often struggle to monitor sales performance across multiple regions, 
 
 # 📷 Dashboard Preview
 
-> Add your dashboard screenshot here.
+> <img width="1102" height="617" alt="Screenshot 2026-06-27 081519" src="https://github.com/user-attachments/assets/b2709adc-2fc4-4ef5-99e7-9409dfd0688d" />
+
 
 ```markdown
 ![Dashboard](https://github.com/zkrish05-byte/sales-performance-dashboard/blob/main/Screenshot%202026-06-27%20081519.png)
